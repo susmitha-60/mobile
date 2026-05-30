@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Galaxy</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* Header */
+header{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:50px;
+    letter-spacing:2px;
+}
+
+header p{
+    margin-top:10px;
+    color:#ccc;
+}
+
+/* Navigation */
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+/* Hero Section */
+.hero{
+    background:linear-gradient(to right,#1e3c72,#2a5298);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h2{
+    font-size:45px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* Section Heading */
+.section-title{
+    text-align:center;
+    font-size:40px;
+    color:black;
+    font-weight:bold;
+    margin:50px 0 30px;
+}
+
+/* Mobile Cards */
+.container{
+    width:90%;
+    margin:auto;
+}
+
+.mobile-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-bottom:60px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:black;
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.spec{
+    margin:8px 0;
+    font-size:16px;
+}
+
+.price{
+    color:green;
+    font-size:22px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* Companies Section */
+.companies{
+    background:#111;
+    color:white;
+    padding:50px;
+    text-align:center;
+}
+
+.companies h2{
+    margin-bottom:25px;
+}
+
+.company-list{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.company{
+    background:#222;
+    padding:15px 25px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+/* Footer */
+footer{
+    background:black;
+    color:#aaa;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>MOBILE GALAXY</h1>
+    <p>Compare Mobile Models, Battery Power & Prices</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Models</a>
+    <a href="#">Brands</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Find Your Perfect Smartphone</h2>
+    <p>Latest Models • Best Battery • Affordable Prices</p>
+</section>
+
+<h2 class="section-title">Popular Mobile Models</h2>
+
+<div class="container">
+
+<div class="mobile-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800">
+<div class="card-content">
+<h3>Samsung Galaxy S25</h3>
+<p class="spec"><b>Battery:</b> 5000 mAh</p>
+<p class="spec"><b>Camera:</b> 200 MP</p>
+<p class="spec"><b>Storage:</b> 256 GB</p>
+<p class="price">₹79,999</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800">
+<div class="card-content">
+<h3>iPhone 16 Pro</h3>
+<p class="spec"><b>Battery:</b> 4676 mAh</p>
+<p class="spec"><b>Camera:</b> 48 MP</p>
+<p class="spec"><b>Storage:</b> 256 GB</p>
+<p class="price">₹1,19,999</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?w=800">
+<div class="card-content">
+<h3>OnePlus 13</h3>
+<p class="spec"><b>Battery:</b> 6000 mAh</p>
+<p class="spec"><b>Camera:</b> 50 MP</p>
+<p class="spec"><b>Storage:</b> 512 GB</p>
+<p class="price">₹69,999</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1567581935884-3349723552ca?w=800">
+<div class="card-content">
+<h3>Xiaomi 15 Ultra</h3>
+<p class="spec"><b>Battery:</b> 5410 mAh</p>
+<p class="spec"><b>Camera:</b> 200 MP</p>
+<p class="spec"><b>Storage:</b> 512 GB</p>
+<p class="price">₹74,999</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=800">
+<div class="card-content">
+<h3>Google Pixel 10</h3>
+<p class="spec"><b>Battery:</b> 5100 mAh</p>
+<p class="spec"><b>Camera:</b> 50 MP</p>
+<p class="spec"><b>Storage:</b> 256 GB</p>
+<p class="price">₹84,999</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800">
+<div class="card-content">
+<h3>Realme GT 8 Pro</h3>
+<p class="spec"><b>Battery:</b> 6500 mAh</p>
+<p class="spec"><b>Camera:</b> 108 MP</p>
+<p class="spec"><b>Storage:</b> 256 GB</p>
+<p class="price">₹49,999</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<section class="companies">
+<h2>Top Smartphone Companies</h2>
+
+<div class="company-list">
+<div class="company">Apple</div>
+<div class="company">Samsung</div>
+<div class="company">OnePlus</div>
+<div class="company">Xiaomi</div>
+<div class="company">Google</div>
+<div class="company">Realme</div>
+<div class="company">Vivo</div>
+<div class="company">Oppo</div>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Mobile Galaxy | Smartphone Comparison Website</p>
+</footer>
+
+</body>
+</html>
